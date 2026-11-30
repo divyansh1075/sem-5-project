@@ -10,9 +10,11 @@ import {
 } from '../controllers/postController.js';
 import { requireAuth, optionalAuth } from '../middleware/auth.js';
 
+
 const router = Router();
 
 router.post('/', requireAuth, createPost);
+
 router.get('/trending-tags', getTrendingTags);
 router.get('/', optionalAuth, getFeedPosts);
 router.get('/:id', optionalAuth, getPostById);

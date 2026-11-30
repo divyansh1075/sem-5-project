@@ -7,10 +7,7 @@ import notificationRoutes from './notificationRoutes.js';
 
 const router = Router();
 
-/**
- * Health check endpoint
- * GET /api/health
- */
+
 router.get('/health', (req, res) => {
   const isDbConnected = mongoose.connection.readyState === 1;
 
