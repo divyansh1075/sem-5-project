@@ -4,6 +4,7 @@ import User from '../models/User.js';
 import { ApiError } from '../utils/ApiError.js';
 import { asyncHandler } from '../utils/asyncHandler.js';
 
+
 export const requireAuth = asyncHandler(async (req, res, next) => {
   const authHeader = req.headers.authorization;
 
