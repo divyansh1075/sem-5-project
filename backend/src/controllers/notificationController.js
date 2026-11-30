@@ -20,12 +20,15 @@ export const getNotifications = asyncHandler(async (req, res) => {
     isRead: false,
   });
 
+
+
+
   const notifications = rawNotifications.map((n) => {
     const sender = n.sender || {};
     const post = n.post || {};
     const name = sender.name || sender.username || 'User';
     const initial = name.charAt(0).toUpperCase();
-
+//const initial = name.charAt(0).toUpperCase();
     let action = 'interacted with your profile';
     if (n.type === 'like') {
       action = 'liked your post';
